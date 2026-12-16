@@ -1,24 +1,26 @@
 # MATHIS CYBER LAB
 
-Laboratoire éducatif de cybersécurité, au thème Matrix noir et vert.
+Plateforme web éducative de cybersécurité, au thème Matrix noir et vert, conçue pour mobile, tablette et ordinateur.
 
-## Modules disponibles dans cette première version
-- OSINT public : ouverture de recherches web et GitHub (les résultats doivent être vérifiés manuellement).
-- RDAP : consultation des informations publiques d'enregistrement de domaines.
-- DNS-over-HTTPS : requêtes A, AAAA, MX, TXT, NS et CNAME via Cloudflare.
-- Analyse structurelle d'URL côté navigateur.
-- SHA-256 via Web Crypto et génération aléatoire de mots de passe.
-- Inspection locale de fichiers et empreinte SHA-256.
-- SQL SQLite local via SQL.js (chargé depuis CDN).
+## Projet
+Le projet vise un catalogue de 80 modules : OSINT public, réseau, sécurité Web/API, SQL, cryptographie, mini-SOC, forensic, analyse Android, threat intelligence, Linux, Windows, Wi-Fi, cloud, conteneurs, sécurité IA, réponse aux incidents, conformité, CTF et bien plus.
 
-## Lancer
-Ouvrir `index.html` dans un navigateur moderne. Le projet Android contient la même interface dans une WebView.
+Le détail complet est dans [CATALOGUE_MODULES.md](CATALOGUE_MODULES.md).
 
-## APK
-GitHub Actions > Build Android APK > artifact `MATHIS-CYBER-LAB-APK`.
+## Lancer le site
+Ouvrir `index.html` dans un navigateur moderne. Pour le publier, activer GitHub Pages dans Settings > Pages et choisir GitHub Actions comme source.
 
-## Site
-Activer GitHub Pages dans Settings > Pages, source GitHub Actions. Le workflow publie ensuite `index.html`.
+## État réel
+La version actuelle de `index.html` est un prototype fonctionnel comprenant notamment :
+- recherches OSINT publiques via moteurs externes ;
+- consultation RDAP ;
+- requêtes DNS-over-HTTPS ;
+- analyse structurelle d'URL ;
+- calcul SHA-256 et génération de mots de passe ;
+- inspection locale et empreinte de fichiers ;
+- SQLite local via SQL.js (chargé depuis CDN).
 
-## Sécurité et limites
-Usage éducatif et défensif uniquement, sur systèmes possédés ou autorisés. Pas de DDoS offensif, intrusion, vol d'identifiants ou collecte de données privées. Les requêtes externes dépendent de la disponibilité des services et des restrictions CORS. Les outils nécessitant serveur, clés API ou permissions spéciales ne sont pas présentés comme opérationnels.
+Les autres modules du catalogue sont des objectifs de développement tant qu'ils ne sont pas implémentés et testés. Aucun résultat fictif ne doit être présenté comme réel.
+
+## Sécurité
+Usage éducatif et défensif uniquement, sur systèmes possédés ou explicitement autorisés. Aucun DDoS offensif, intrusion non autorisée, vol d'identifiants, contournement de comptes ou collecte de données privées. Les fonctions qui exigent un serveur, une clé API ou une permission spécifique doivent l'indiquer clairement.
